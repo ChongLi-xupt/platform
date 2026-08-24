@@ -1,0 +1,4 @@
+numpy>=1.21
+matplotlib>=3.4
+scipy>=1.7     # optional: faster statistical tests (pure-numpy fallback included)
+pymoo>=0.6     # optional: only for the NSGA-III wrapper baseline
