@@ -137,7 +137,7 @@ If you use this code, please cite the associated paper:
 ```bibtex
 @article{pfdmcmoea2026,
   title   = {PFDM-CMOEA: A Personalized Federated Dual-Membrane Constrained Multi-Objective Evolutionary Algorithm for Task Offloading in Heterogeneous Edge Computing},
-  author  = {Anonymous},
+  author  = {Shouheng Tuo, Chong Li, Ye Tian, Yixin Yang, and Huiying Hu},
   year    = {2026},
   note    = {Under review}
 }
