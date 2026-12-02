@@ -1,150 +1,88 @@
-# PFDM-CMOEA
+# 异构边缘协同优化实验平台
 
-本地集成版包含 PFDM-CMOEA 原仓库的 `core/` 和 `experiments/`。Web 平台从仓库根目录加载 PFDM-CMOEA，Edge-FML 通过 `platform/edge_fml/` 中的 Python 移植运行。原 MATLAB 实现位于 `extensions/Edge-FML/`，用于核对算法、基准和实验配置。部署和评价方法见 [平台说明](platform/INTEGRATION.md)。
+本系统在同一个 Web 界面中运行两项研究工作 **PFDM-CMOEA** 和 **Edge-FML**。用户可以配置场景与运行预算、启动单次实验或算法对比批次、按区域查看三维 Pareto 前沿，并导出结果。两项工作各自使用原有的优化模型，由平台统一管理任务和展示结果。
 
-**Personalized Federated Dual-Membrane Constrained Multi-Objective Evolutionary Algorithm** for joint task offloading and resource allocation in heterogeneous edge computing environments.
+| 研究工作 | 系统中的实现 | 三个优化目标 |
+| --- | --- | --- |
+| PFDM-CMOEA | 直接调用本仓库的 Python 核心，使用双膜搜索与选择性迁移求解任务卸载、CPU 和带宽分配 | 加权总时延、资源消耗代理、加权安全失配 |
+| Edge-FML | 通过 Python 移植版运行区域聚类、分层协同与异构解适配 | 累计设备时延、模型能耗、数据量加权安全风险 |
 
-This repository contains the complete, runnable source code of PFDM-CMOEA, five baseline algorithms, the ablation-study framework, and the statistical analysis pipeline used in the paper.
+## 快速启动
 
-## Problem
-
-Multiple edge regions, each with a set of heterogeneous servers, must jointly optimize the placement and resource provisioning of delay-sensitive tasks. The problem is a constrained multi-objective optimization problem (CMOP) with three objectives:
-
-| Objective | Description |
-|---|---|
-| `f1` | Total weighted task delay |
-| `f2` | Total energy consumption (DVFS model, P ∝ f³) |
-| `f3` | Total security risk |
-
-subject to four hard constraints: unique task–server assignment (C1), CPU capacity (C2), bandwidth capacity (C3), and per-task deadlines (C4). Security is handled as a *soft* objective (f3); for the critical task subset C (tasks whose security level exceeds a threshold), security violations additionally enter the hierarchical violation vector used to compare infeasible solutions.
-
-## Algorithm Overview
-
-PFDM-CMOEA combines:
-
-1. **Similarity-Gated Elite Transfer (SG-ET)** — cross-region elite migration gated by inter-region similarity (resource pressure, task profile, objectives/feasibility, niche occupancy). *Note:* although class/parameter names in the code retain the word "federation" for backward compatibility, the mechanism is an island-model elite transfer, **not** Federated Learning — there is no model-parameter aggregation, no gradients, and no local-training/global-round nesting.
-2. **Dual-membrane constraint handling** — a Feasible Membrane (FM) and an Exploration Membrane (EM) with pattern-stratified near-feasible retention, inspired by C-TAEA.
-3. **Reference-vector-guided selection** — objective normalization and Angle-Penalized Distance (APD), inspired by RVEA.
-4. **Fast repair operator** — deterministic, deadline- and security-aware reassignment/reallocation.
-
-## Repository Structure
-
-```
-PFDM-CMOEA/
-├── README.md
-├── LICENSE                  # MIT License
-├── requirements.txt
-├── core/
-│   ├── my_pfdm_cmoea3.py    # PFDM-CMOEA algorithm + scenario factory + prior-based HV reference points
-│   ├── comparison_algorithms.py  # Baselines: MOPSO-CD, DRLOS-EMCMO, IMTCMO, IMTCMO-BS, MTDMS (+ optional pymoo wrappers)
-│   ├── statistical_upgrade.py    # A12 effect size, bootstrap CIs, Holm correction, pure-numpy Wilcoxon
-│   └── generate_report.py        # HTML report generator used by the demo entry point
-└── experiments/
-    ├── run_comparison.py         # Single-scenario comparison experiment
-    ├── run_full_comparison.py    # Full comparison: 6 algorithms x 4 scenarios x 10 repeats x 200 generations
-    ├── ablation_study.py         # Ablation framework (6 variants)
-    ├── run_full_ablation.py      # Full ablation: 6 variants x 4 scenarios x 10 repeats x 200 generations
-    ├── analyze_results_200gen.py # Statistical analysis + figures + Markdown report from the JSON results
-    └── plot_comparison_final.py  # Final publication-style comparison figures
-```
-
-## Requirements
-
-- Python 3.8+
-- `numpy`
-- `matplotlib`
-- `scipy` (optional — enables faster statistical tests; a pure-numpy fallback is provided)
-- `pymoo` (optional — only needed for the NSGA-III wrapper baseline; all results in the paper use the five self-contained baselines above)
+需要 Git 和 Docker Compose。Windows 可使用 Docker Desktop 的 Linux 容器模式。
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/ChongLi-xupt/platform.git
+cd platform
+docker compose -f platform/compose.yaml up -d --build
 ```
 
-## Quick Start
+构建完成后打开 [http://localhost:8766](http://localhost:8766)。平台默认仅在本机开放，两套算法均使用 Python 执行。
 
 ```bash
-cd PFDM-CMOEA
-python -c "
-import sys; sys.path.insert(0, 'core')
-from my_pfdm_cmoea3 import PFDM_CMOEA_PlusPlus, ScenarioFactory, set_seed
-set_seed(42)
-algo = PFDM_CMOEA_PlusPlus(region_configs=ScenarioFactory.medium(),
-                           pop_size=40, max_generations=50, verbose=False)
-fronts = algo.run()
-print({rid: len(front) for rid, front in fronts.items()})
-"
+# 查看服务状态
+docker compose -f platform/compose.yaml ps
+
+# 停止服务，保留实验记录
+docker compose -f platform/compose.yaml down
 ```
 
-## Reproducing the Paper Experiments
-
-### 1. Comparison experiment (Table III / Fig. results)
+也可以在仓库根目录用 Python 3.11 或 3.12 直接运行：
 
 ```bash
-python experiments/run_full_comparison.py
+python -m pip install -r platform/requirements.txt
+python platform/server.py --port 8766
 ```
 
-Runs 6 algorithms (PFDM-CMOEA, MOPSO-CD, DRLOS-EMCMO, IMTCMO, IMTCMO-BS, MTDMS) on 4 scenarios (`medium`, `high_heterogeneity`, `deadline_tight`, `security_sensitive`) with 10 independent repetitions and 200 generations each (population size 80; 240 runs in total). Results are written incrementally to `comparison_results/{scenario}_results.json`, so interrupted runs can be resumed.
+容器运行记录保存在 Compose 命名卷中，直接运行时默认写入 `platform/runs/`。离线镜像、日志与备份方式见 [Docker 运行说明](platform/DOCKER.md)。
 
-A single scenario can be run via:
+## 使用流程
 
-```bash
-python experiments/run_comparison.py
-```
+### 单次实验
 
-(edit the `SCENARIOS`/`ALGORITHMS` lists in `main()`, or import `run_comparison_experiment` directly).
+1. 在「单次实验」页选择 **PFDM-CMOEA** 或 **Edge-FML**，再选择场景。
+2. 展开「种子与运行预算」查看或调整参数。Edge-FML 原始基准场景会自动设置区域数并锁定种群 50、5 轮协同、每轮 20 代。
+3. 点击「运行实验」。可查看任务状态、打开日志或取消任务，已完成的任务可通过实验记录搜索。
+4. 在「运行结果」选择区域。拖动 3D 散点图旋转，使用滚轮缩放，点击解点查看决策变量。也可填写三个目标的偏好权重，由系统从当前区域的可行解中选出方案。
+5. 导出完整 **JSON** 或解集 **CSV**。系统支持导入平台 v1 JSON，并保留填写的历史来源。
 
-### 2. Ablation study (Table II)
+PFDM-CMOEA 提供 `small_low`、`medium`、`high_heterogeneity`、`deadline_tight` 和 `security_sensitive`。Edge-FML 提供自定义场景和四套原始基准输入：
 
-```bash
-python experiments/run_full_ablation.py
-```
+| Edge-FML 基准 | 区域数 |
+| --- | ---: |
+| `benchmark_small` | 5 |
+| `benchmark_medium` | 10 |
+| `benchmark_large` | 20 |
+| `benchmark_heterogeneous` | 10 |
 
-Evaluates six variants — Full, NoTransfer, NoDualMem, NoRepair, NoRefVec, NoNearFeasible — on the same 4 scenarios x 10 repeats x 200 generations protocol. Output: `ablation_results/ablation_{scenario}_200gen_10rep.json`.
+### 算法对比
 
-For a quick check:
+在 [算法对比页](http://localhost:8766/comparison.html) 选择问题模型、场景和基线，再点击「运行对比」。两个模型下均可选 **MOPSO-CD、DRLOS-EMCMO、IMTCMO、IMTCMO-BS 和 MTDMS**。PFDM-CMOEA 使用仓库中的原生基线，Edge-FML 使用针对自身变量和约束适配的 Python 基线。
 
-```bash
-python experiments/ablation_study.py --scenario medium --repeats 2 --generations 30 --quick
-```
+同一批次使用相同场景和种子配置，算法依次运行，各自保存状态、日志和结果。选择区域后可查看算法用时、HV、可行率、前沿点数，以及叠加在同一坐标系中的 3D 前沿。图例可单独显示或隐藏某个算法。每个批次使用一个搜索种子，种群和代数一致时，各算法实际执行的目标评估次数仍可能不同。
 
-### 3. Statistical analysis and figures
+### 论文归档
 
-```bash
-python experiments/analyze_results_200gen.py    # A12 + Wilcoxon + Holm, figures, Markdown report
-python experiments/plot_comparison_final.py     # publication-style comparison figures
-```
+[论文归档页](http://localhost:8766/original)提供两项工作的历史实验资料与来源。PFDM-CMOEA 的[原配置对比页](http://localhost:8766/original/run-comparison.html)可另行启动归档脚本，按 4 个场景、6 个算法、每个组合 10 次重复的协议运行。归档脚本沿用论文指标，系统新跑的批次使用下述平台口径。详见 [原论文实验说明](platform/RESEARCH.md)。
 
-## Evaluation Protocol
+## 评价口径
 
-- **Metrics:** hypervolume (HV), feasibility ratio, mean delay, mean energy, mean security risk.
-- **HV reference points:** derived from *problem priors* (algorithm-independent nadir estimates x 1.1), shared by all algorithms — no circular dependence on any algorithm's output.
-- **Statistical tests:** Vargha–Delaney A12 effect size, Wilcoxon signed-rank test (pure-numpy implementation provided), Holm–Bonferroni family-wise correction, bootstrap 95% confidence intervals.
-- **Reproducibility:** seeds are fixed per trial (`set_seed(42 + trial)`); identical seeds and code reproduce the reported results exactly.
+- **可行率**按各区域最终种群中的可行个体比例计算。**HV**按最终可行非支配解集计算，使用场景先验参考点归一化。
+- 系统只对模型、实际场景、目标定义、约束与参考点等口径一致的结果做直接比较。PFDM-CMOEA 的资源消耗代理和 Edge-FML 的模型能耗分别解释。
+- Edge-FML 基准输入保留源文件与 SHA-256。当前运行结果来自 Python 移植及适配实现，与原 MATLAB 历史数值的逐项一致性仍待核验。
 
-## Scenarios
+## 代码位置
 
-| Scenario | Key characteristic |
-|---|---|
-| `medium` | Balanced difficulty across regions |
-| `high_heterogeneity` | Regions differ strongly in capacity / deadline / security demands |
-| `deadline_tight` | Uniformly tight deadlines; feasible solutions are sparse |
-| `security_sensitive` | High-security tasks vs. low-security servers; non-zero f3 range |
+| 路径 | 内容 |
+| --- | --- |
+| [`core/`](core/) | PFDM-CMOEA、基线和评价相关实现 |
+| [`experiments/`](experiments/) | PFDM-CMOEA 实验脚本 |
+| [`platform/edge_fml/`](platform/edge_fml/) | Edge-FML 的 Python 模型、优化器和基线 |
+| [`platform/web/`](platform/web/) | 单次实验、算法对比、三维前沿和论文归档界面 |
+| [`platform/server.py`](platform/server.py) · [`platform/worker.py`](platform/worker.py) | Web API、任务管理与算法执行 |
+| [`platform/compose.yaml`](platform/compose.yaml) | Docker Compose 配置 |
+| [`extensions/Edge-FML/`](extensions/Edge-FML/) | 用于核对的 Edge-FML MATLAB 参考源码 |
 
-Additional scenarios (e.g., mentor/student regions designed to expose the warm-start value of elite transfer) are available in `ScenarioFactory` within `core/my_pfdm_cmoea3.py`.
+[平台实现说明](platform/INTEGRATION.md) · [API 与结果格式](platform/API.md) · [MIT 许可](LICENSE)
 
-## Citation
-
-If you use this code, please cite the associated paper:
-
-```bibtex
-@article{pfdmcmoea2026,
-  title   = {PFDM-CMOEA: A Personalized Federated Dual-Membrane Constrained Multi-Objective Evolutionary Algorithm for Task Offloading in Heterogeneous Edge Computing},
-  author  = {Shouheng Tuo, Chong Li, Ye Tian, Yixin Yang, and Huiying Hu},
-  year    = {2026},
-  note    = {Under review}
-}
-```
-
-## License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE).
+原始项目：[PFDM-CMOEA](https://github.com/ChongLi-xupt/PFDM-CMOEA) · [Edge-FML](https://github.com/ChongLi-xupt/Edge-FML)
