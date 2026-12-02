@@ -1,0 +1,1964 @@
+{
+  "PFDM-CMOEA": [
+    {
+      "0": {
+        "front_size": 43,
+        "feasible_count": 43,
+        "pop_size": 43,
+        "feasible_pop_count": 43,
+        "hv": 0.99375,
+        "igd_proxy": 12.947718694688065,
+        "delay_mean": 33.67949266468112,
+        "energy_mean": 0.001273187919089728,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 60,
+        "feasible_count": 60,
+        "pop_size": 60,
+        "feasible_pop_count": 60,
+        "hv": 0.99975,
+        "igd_proxy": 2.9266114313159854,
+        "delay_mean": 19.67699149655034,
+        "energy_mean": 0.0010408680254494422,
+        "risk_mean": 0.9718167671471741
+      },
+      "2": {
+        "front_size": 40,
+        "feasible_count": 40,
+        "pop_size": 40,
+        "feasible_pop_count": 40,
+        "hv": 0.996,
+        "igd_proxy": 5.380058292387993,
+        "delay_mean": 27.141261045022468,
+        "energy_mean": 0.0019304212106145036,
+        "risk_mean": 1.1417441987401518
+      }
+    },
+    {
+      "0": {
+        "front_size": 33,
+        "feasible_count": 33,
+        "pop_size": 33,
+        "feasible_pop_count": 33,
+        "hv": 0.993,
+        "igd_proxy": 10.410511518042307,
+        "delay_mean": 28.259402334551275,
+        "energy_mean": 0.0015722072397381121,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 38,
+        "feasible_count": 38,
+        "pop_size": 38,
+        "feasible_pop_count": 38,
+        "hv": 0.99875,
+        "igd_proxy": 4.485853523208379,
+        "delay_mean": 20.014585794406592,
+        "energy_mean": 0.0011258885201369765,
+        "risk_mean": 0.2880652395138251
+      },
+      "2": {
+        "front_size": 60,
+        "feasible_count": 60,
+        "pop_size": 60,
+        "feasible_pop_count": 60,
+        "hv": 0.997,
+        "igd_proxy": 5.382300964378587,
+        "delay_mean": 30.287612523229157,
+        "energy_mean": 0.0013750898792001985,
+        "risk_mean": 0.9104517407298727
+      }
+    },
+    {
+      "0": {
+        "front_size": 37,
+        "feasible_count": 37,
+        "pop_size": 37,
+        "feasible_pop_count": 37,
+        "hv": 0.995,
+        "igd_proxy": 11.521113581197707,
+        "delay_mean": 32.11960214302559,
+        "energy_mean": 0.001153838465379591,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 42,
+        "feasible_count": 42,
+        "pop_size": 42,
+        "feasible_pop_count": 42,
+        "hv": 0.99925,
+        "igd_proxy": 2.907422871372402,
+        "delay_mean": 20.85927128849647,
+        "energy_mean": 0.0009680900914925477,
+        "risk_mean": 0.8830308081373452
+      },
+      "2": {
+        "front_size": 57,
+        "feasible_count": 57,
+        "pop_size": 57,
+        "feasible_pop_count": 57,
+        "hv": 0.99825,
+        "igd_proxy": 4.37335863462085,
+        "delay_mean": 27.3191778777806,
+        "energy_mean": 0.0016988881462425963,
+        "risk_mean": 0.888669634257946
+      }
+    },
+    {
+      "0": {
+        "front_size": 38,
+        "feasible_count": 38,
+        "pop_size": 38,
+        "feasible_pop_count": 38,
+        "hv": 0.99725,
+        "igd_proxy": 11.962211755792016,
+        "delay_mean": 31.595764909651688,
+        "energy_mean": 0.0014659569618755402,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 60,
+        "feasible_count": 60,
+        "pop_size": 60,
+        "feasible_pop_count": 60,
+        "hv": 1.0,
+        "igd_proxy": 3.723783940615862,
+        "delay_mean": 20.137028652894188,
+        "energy_mean": 0.0011671458153580784,
+        "risk_mean": 0.9290546115141586
+      },
+      "2": {
+        "front_size": 60,
+        "feasible_count": 60,
+        "pop_size": 60,
+        "feasible_pop_count": 60,
+        "hv": 0.99375,
+        "igd_proxy": 4.196379592744095,
+        "delay_mean": 27.476675121694264,
+        "energy_mean": 0.0017188851564914666,
+        "risk_mean": 1.3384745073021669
+      }
+    },
+    {
+      "0": {
+        "front_size": 45,
+        "feasible_count": 45,
+        "pop_size": 45,
+        "feasible_pop_count": 45,
+        "hv": 0.9935,
+        "igd_proxy": 13.21474170300069,
+        "delay_mean": 37.6108333731641,
+        "energy_mean": 0.0010560420916467562,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 49,
+        "feasible_count": 49,
+        "pop_size": 49,
+        "feasible_pop_count": 49,
+        "hv": 0.9995,
+        "igd_proxy": 2.2620387976765075,
+        "delay_mean": 19.82647420773129,
+        "energy_mean": 0.0011029618551444454,
+        "risk_mean": 0.6724247365439117
+      },
+      "2": {
+        "front_size": 60,
+        "feasible_count": 60,
+        "pop_size": 60,
+        "feasible_pop_count": 60,
+        "hv": 0.99625,
+        "igd_proxy": 6.014510801852588,
+        "delay_mean": 27.15003174069722,
+        "energy_mean": 0.0020086028659862466,
+        "risk_mean": 1.2531647686070575
+      }
+    },
+    {
+      "0": {
+        "front_size": 37,
+        "feasible_count": 37,
+        "pop_size": 37,
+        "feasible_pop_count": 37,
+        "hv": 0.9935,
+        "igd_proxy": 11.167051816544406,
+        "delay_mean": 33.39202033596318,
+        "energy_mean": 0.0013694850381997781,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 60,
+        "feasible_count": 60,
+        "pop_size": 60,
+        "feasible_pop_count": 60,
+        "hv": 0.99925,
+        "igd_proxy": 3.4708580451983937,
+        "delay_mean": 21.06241252930641,
+        "energy_mean": 0.001069409122922395,
+        "risk_mean": 0.9117244166430739
+      },
+      "2": {
+        "front_size": 60,
+        "feasible_count": 60,
+        "pop_size": 60,
+        "feasible_pop_count": 60,
+        "hv": 0.99625,
+        "igd_proxy": 5.229522284237627,
+        "delay_mean": 29.31709497943877,
+        "energy_mean": 0.0015917773557140589,
+        "risk_mean": 0.7980126048435615
+      }
+    },
+    {
+      "0": {
+        "front_size": 36,
+        "feasible_count": 36,
+        "pop_size": 36,
+        "feasible_pop_count": 36,
+        "hv": 0.993,
+        "igd_proxy": 13.305670897534513,
+        "delay_mean": 32.47483231865555,
+        "energy_mean": 0.0014579526376088414,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 27,
+        "feasible_count": 27,
+        "pop_size": 27,
+        "feasible_pop_count": 27,
+        "hv": 0.99925,
+        "igd_proxy": 4.399384257343036,
+        "delay_mean": 19.92948261166016,
+        "energy_mean": 0.0012526032897689637,
+        "risk_mean": 0.18405029263223913
+      },
+      "2": {
+        "front_size": 54,
+        "feasible_count": 54,
+        "pop_size": 54,
+        "feasible_pop_count": 54,
+        "hv": 0.997,
+        "igd_proxy": 4.997638283212961,
+        "delay_mean": 27.98776754716416,
+        "energy_mean": 0.00166385108352539,
+        "risk_mean": 0.7896031043352814
+      }
+    },
+    {
+      "0": {
+        "front_size": 40,
+        "feasible_count": 40,
+        "pop_size": 40,
+        "feasible_pop_count": 40,
+        "hv": 0.99325,
+        "igd_proxy": 11.33369532237804,
+        "delay_mean": 33.05573223524243,
+        "energy_mean": 0.0012084861826539143,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 44,
+        "feasible_count": 44,
+        "pop_size": 44,
+        "feasible_pop_count": 44,
+        "hv": 0.999,
+        "igd_proxy": 2.8310508792732083,
+        "delay_mean": 19.93692051881358,
+        "energy_mean": 0.0010044401568899929,
+        "risk_mean": 0.4328200115921981
+      },
+      "2": {
+        "front_size": 54,
+        "feasible_count": 54,
+        "pop_size": 54,
+        "feasible_pop_count": 54,
+        "hv": 0.99725,
+        "igd_proxy": 5.376801035841587,
+        "delay_mean": 28.69485365608377,
+        "energy_mean": 0.0014701582293857667,
+        "risk_mean": 0.4674752698826423
+      }
+    },
+    {
+      "0": {
+        "front_size": 39,
+        "feasible_count": 39,
+        "pop_size": 39,
+        "feasible_pop_count": 39,
+        "hv": 0.99475,
+        "igd_proxy": 11.063503834652234,
+        "delay_mean": 30.61535854669826,
+        "energy_mean": 0.0014615815079975915,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 60,
+        "feasible_count": 60,
+        "pop_size": 60,
+        "feasible_pop_count": 60,
+        "hv": 0.9995,
+        "igd_proxy": 3.733562952412196,
+        "delay_mean": 19.822912096920163,
+        "energy_mean": 0.001134382980712945,
+        "risk_mean": 0.182636648287276
+      },
+      "2": {
+        "front_size": 33,
+        "feasible_count": 33,
+        "pop_size": 33,
+        "feasible_pop_count": 33,
+        "hv": 0.99825,
+        "igd_proxy": 5.206035800569037,
+        "delay_mean": 28.845069331049714,
+        "energy_mean": 0.0014152817040733081,
+        "risk_mean": 0.17377936487343235
+      }
+    },
+    {
+      "0": {
+        "front_size": 36,
+        "feasible_count": 36,
+        "pop_size": 36,
+        "feasible_pop_count": 36,
+        "hv": 0.99225,
+        "igd_proxy": 14.49994307119364,
+        "delay_mean": 35.61908024477756,
+        "energy_mean": 0.0012507698840235214,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 49,
+        "feasible_count": 49,
+        "pop_size": 49,
+        "feasible_pop_count": 49,
+        "hv": 0.999,
+        "igd_proxy": 3.497271871106017,
+        "delay_mean": 17.23876618618075,
+        "energy_mean": 0.0015298048702017896,
+        "risk_mean": 0.3923217855218786
+      },
+      "2": {
+        "front_size": 60,
+        "feasible_count": 60,
+        "pop_size": 60,
+        "feasible_pop_count": 60,
+        "hv": 0.99675,
+        "igd_proxy": 4.111723105780401,
+        "delay_mean": 28.98776260877259,
+        "energy_mean": 0.0014361522325832133,
+        "risk_mean": 0.8155642400134994
+      }
+    }
+  ],
+  "MOPSO-CD": [
+    {
+      "0": {
+        "front_size": 10,
+        "feasible_count": 11,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.425369110314396,
+        "energy_mean": 0.0029040412042600967,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 2,
+        "feasible_count": 3,
+        "pop_size": 80,
+        "hv": 0.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 27.54993679277956,
+        "energy_mean": 0.0017312588425523537,
+        "risk_mean": 5.919134539469955
+      },
+      "2": {
+        "front_size": 26,
+        "feasible_count": 29,
+        "pop_size": 80,
+        "hv": 0.99625,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.820731160493107,
+        "energy_mean": 0.002831869406665932,
+        "risk_mean": 2.4534176506633667
+      }
+    },
+    {
+      "0": {
+        "front_size": 15,
+        "feasible_count": 16,
+        "pop_size": 80,
+        "hv": 0.9985,
+        "igd_proxy": Infinity,
+        "delay_mean": 13.912909456022216,
+        "energy_mean": 0.00268842199629026,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 9,
+        "feasible_count": 9,
+        "pop_size": 80,
+        "hv": 0.99825,
+        "igd_proxy": Infinity,
+        "delay_mean": 27.95431481916056,
+        "energy_mean": 0.001835265286303926,
+        "risk_mean": 5.545855215916268
+      },
+      "2": {
+        "front_size": 26,
+        "feasible_count": 27,
+        "pop_size": 80,
+        "hv": 0.998,
+        "igd_proxy": Infinity,
+        "delay_mean": 28.083878705476163,
+        "energy_mean": 0.0025627837431126833,
+        "risk_mean": 2.2234417241928686
+      }
+    },
+    {
+      "0": {
+        "front_size": 19,
+        "feasible_count": 20,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.831701892066707,
+        "energy_mean": 0.0029584460922529123,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 10,
+        "feasible_count": 10,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 25.557461287019073,
+        "energy_mean": 0.0016575651033668044,
+        "risk_mean": 4.07527313674829
+      },
+      "2": {
+        "front_size": 35,
+        "feasible_count": 36,
+        "pop_size": 80,
+        "hv": 0.997,
+        "igd_proxy": Infinity,
+        "delay_mean": 29.64230026234098,
+        "energy_mean": 0.002467296014795123,
+        "risk_mean": 2.8209967738983615
+      }
+    },
+    {
+      "0": {
+        "front_size": 14,
+        "feasible_count": 20,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 13.66056171613119,
+        "energy_mean": 0.00292160028576408,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 6,
+        "feasible_count": 6,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.073252526903257,
+        "energy_mean": 0.0019971038916573244,
+        "risk_mean": 4.089092195752306
+      },
+      "2": {
+        "front_size": 37,
+        "feasible_count": 40,
+        "pop_size": 80,
+        "hv": 0.99725,
+        "igd_proxy": Infinity,
+        "delay_mean": 28.650592590693226,
+        "energy_mean": 0.0026145555237969543,
+        "risk_mean": 2.5284499364282182
+      }
+    },
+    {
+      "0": {
+        "front_size": 18,
+        "feasible_count": 22,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.330989208947758,
+        "energy_mean": 0.0029778044562822183,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 4,
+        "feasible_count": 4,
+        "pop_size": 80,
+        "hv": 0.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 28.817441902310946,
+        "energy_mean": 0.001463011421819756,
+        "risk_mean": 2.988791867123092
+      },
+      "2": {
+        "front_size": 28,
+        "feasible_count": 32,
+        "pop_size": 80,
+        "hv": 0.9965,
+        "igd_proxy": Infinity,
+        "delay_mean": 28.48885364954677,
+        "energy_mean": 0.0025978643065894466,
+        "risk_mean": 2.660534905846718
+      }
+    },
+    {
+      "0": {
+        "front_size": 16,
+        "feasible_count": 16,
+        "pop_size": 80,
+        "hv": 0.99875,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.350351418181814,
+        "energy_mean": 0.0028088851012481007,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 6,
+        "feasible_count": 6,
+        "pop_size": 80,
+        "hv": 0.998,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.794746408895275,
+        "energy_mean": 0.0016030157854934229,
+        "risk_mean": 5.1763209237740515
+      },
+      "2": {
+        "front_size": 28,
+        "feasible_count": 29,
+        "pop_size": 80,
+        "hv": 0.99575,
+        "igd_proxy": Infinity,
+        "delay_mean": 30.409730197101588,
+        "energy_mean": 0.0023288971790633496,
+        "risk_mean": 2.352417310001772
+      }
+    },
+    {
+      "0": {
+        "front_size": 17,
+        "feasible_count": 19,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.631631352401707,
+        "energy_mean": 0.0029110995762777533,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 9,
+        "feasible_count": 9,
+        "pop_size": 80,
+        "hv": 0.9955,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.62225156987441,
+        "energy_mean": 0.0016313748906163499,
+        "risk_mean": 6.463920392336719
+      },
+      "2": {
+        "front_size": 46,
+        "feasible_count": 46,
+        "pop_size": 80,
+        "hv": 0.9955,
+        "igd_proxy": Infinity,
+        "delay_mean": 28.690677705827234,
+        "energy_mean": 0.0024092026847020616,
+        "risk_mean": 2.8993168393127573
+      }
+    },
+    {
+      "0": {
+        "front_size": 9,
+        "feasible_count": 13,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.729785564419558,
+        "energy_mean": 0.002954693496725696,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 7,
+        "feasible_count": 7,
+        "pop_size": 80,
+        "hv": 0.99625,
+        "igd_proxy": Infinity,
+        "delay_mean": 27.84660470516551,
+        "energy_mean": 0.0017054885905558735,
+        "risk_mean": 6.097133880401645
+      },
+      "2": {
+        "front_size": 31,
+        "feasible_count": 33,
+        "pop_size": 80,
+        "hv": 0.993,
+        "igd_proxy": Infinity,
+        "delay_mean": 28.95048312892078,
+        "energy_mean": 0.002469403950927131,
+        "risk_mean": 2.938201111685764
+      }
+    },
+    {
+      "0": {
+        "front_size": 8,
+        "feasible_count": 14,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 13.65536912093786,
+        "energy_mean": 0.003114456335605463,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 8,
+        "feasible_count": 9,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.888698301499534,
+        "energy_mean": 0.0017359100331366074,
+        "risk_mean": 5.586045393948627
+      },
+      "2": {
+        "front_size": 35,
+        "feasible_count": 36,
+        "pop_size": 80,
+        "hv": 0.99725,
+        "igd_proxy": Infinity,
+        "delay_mean": 28.458898120886673,
+        "energy_mean": 0.0026420487337839704,
+        "risk_mean": 2.8407317784629122
+      }
+    },
+    {
+      "0": {
+        "front_size": 14,
+        "feasible_count": 17,
+        "pop_size": 80,
+        "hv": 0.99875,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.974845461808838,
+        "energy_mean": 0.003204031836268332,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 7,
+        "feasible_count": 7,
+        "pop_size": 80,
+        "hv": 0.9985,
+        "igd_proxy": Infinity,
+        "delay_mean": 27.359729382305282,
+        "energy_mean": 0.0017122648036307297,
+        "risk_mean": 4.942641948661946
+      },
+      "2": {
+        "front_size": 23,
+        "feasible_count": 25,
+        "pop_size": 80,
+        "hv": 0.9985,
+        "igd_proxy": Infinity,
+        "delay_mean": 29.395874649193274,
+        "energy_mean": 0.0023054552441172356,
+        "risk_mean": 2.792606387985462
+      }
+    }
+  ],
+  "DRLOS-EMCMO": [
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 18.88950448981364,
+        "energy_mean": 0.0018338388062904328,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 28.292695417579786,
+        "energy_mean": 0.001828244169395954,
+        "risk_mean": 1.4752876510221822
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 35.051209139654624,
+        "energy_mean": 0.0020300929745112987,
+        "risk_mean": 3.151646147787713
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 14.673444413992522,
+        "energy_mean": 0.0019587661476843654,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.947076598030325,
+        "energy_mean": 0.0015139771585803723,
+        "risk_mean": 7.577616997279636
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9975,
+        "igd_proxy": Infinity,
+        "delay_mean": 33.692094175878324,
+        "energy_mean": 0.002036946823909864,
+        "risk_mean": 3.8289741084044424
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9985,
+        "igd_proxy": Infinity,
+        "delay_mean": 15.711300126263144,
+        "energy_mean": 0.001999302784346419,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 30.287320960662107,
+        "energy_mean": 0.0011169345027658062,
+        "risk_mean": 4.884751691008945
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99525,
+        "igd_proxy": Infinity,
+        "delay_mean": 31.6868069746909,
+        "energy_mean": 0.0022256757938591294,
+        "risk_mean": 3.58304794097141
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 8.960406999065118,
+        "energy_mean": 0.0029303058334698867,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99875,
+        "igd_proxy": Infinity,
+        "delay_mean": 25.02516799987815,
+        "energy_mean": 0.001794730922126285,
+        "risk_mean": 2.956400665290857
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99875,
+        "igd_proxy": Infinity,
+        "delay_mean": 30.195744782750364,
+        "energy_mean": 0.0022724918229058114,
+        "risk_mean": 2.6711481714841945
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9985,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.474392197234192,
+        "energy_mean": 0.0024555247007679755,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 28.12863094031645,
+        "energy_mean": 0.0015110914804001723,
+        "risk_mean": 3.026673905497396
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.997,
+        "igd_proxy": Infinity,
+        "delay_mean": 35.47129414960382,
+        "energy_mean": 0.001947077577350132,
+        "risk_mean": 3.514661761643997
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 15.851750005105973,
+        "energy_mean": 0.002065017110544805,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99625,
+        "igd_proxy": Infinity,
+        "delay_mean": 32.206642708240565,
+        "energy_mean": 0.0014462086711139492,
+        "risk_mean": 3.003074103916716
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9955,
+        "igd_proxy": Infinity,
+        "delay_mean": 33.776956867467256,
+        "energy_mean": 0.0021101778404601056,
+        "risk_mean": 3.7011559038386586
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 13.726747771559928,
+        "energy_mean": 0.001955852232772401,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 27.322276147833144,
+        "energy_mean": 0.0016516500742980692,
+        "risk_mean": 2.191772504426506
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99325,
+        "igd_proxy": Infinity,
+        "delay_mean": 34.72826711501384,
+        "energy_mean": 0.002079002903613548,
+        "risk_mean": 3.7154096687848672
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 13.538981990193282,
+        "energy_mean": 0.00228480629263162,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.856841150135075,
+        "energy_mean": 0.0013120667205691815,
+        "risk_mean": 4.216973664785052
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99775,
+        "igd_proxy": Infinity,
+        "delay_mean": 32.30655929778008,
+        "energy_mean": 0.0020346755393725762,
+        "risk_mean": 4.14813247889185
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 19.70699946195716,
+        "energy_mean": 0.001818469750736499,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 27.422190561877482,
+        "energy_mean": 0.001605016213830674,
+        "risk_mean": 9.324963764574118
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99325,
+        "igd_proxy": Infinity,
+        "delay_mean": 31.91418128871868,
+        "energy_mean": 0.0020126012153638814,
+        "risk_mean": 3.440794407863733
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 14.822626329503617,
+        "energy_mean": 0.0016946227395098188,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.264324882511744,
+        "energy_mean": 0.0021902321915027536,
+        "risk_mean": 9.410447472540156
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.996,
+        "igd_proxy": Infinity,
+        "delay_mean": 34.68823379324124,
+        "energy_mean": 0.001978494250812359,
+        "risk_mean": 3.4457822636657744
+      }
+    }
+  ],
+  "IMTCMO": [
+    {
+      "0": {
+        "front_size": 8,
+        "feasible_count": 68,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.92890435217557,
+        "energy_mean": 0.0035946001886714937,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 16,
+        "feasible_count": 79,
+        "pop_size": 80,
+        "hv": 0.9985,
+        "igd_proxy": Infinity,
+        "delay_mean": 22.22812981098237,
+        "energy_mean": 0.001979745399639624,
+        "risk_mean": 4.224183741144513
+      },
+      "2": {
+        "front_size": 9,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.998,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.103442153418797,
+        "energy_mean": 0.0033769547206999274,
+        "risk_mean": 2.359866842484545
+      }
+    },
+    {
+      "0": {
+        "front_size": 8,
+        "feasible_count": 67,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.421811044247237,
+        "energy_mean": 0.0036673695468871204,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 7,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 21.147411653322507,
+        "energy_mean": 0.0020191912579677995,
+        "risk_mean": 3.9624999541795605
+      },
+      "2": {
+        "front_size": 19,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99825,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.23294514701631,
+        "energy_mean": 0.0034492776365345006,
+        "risk_mean": 2.490752245444387
+      }
+    },
+    {
+      "0": {
+        "front_size": 6,
+        "feasible_count": 67,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.162935847842233,
+        "energy_mean": 0.003597031328703728,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 21,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 21.773897370079546,
+        "energy_mean": 0.0019332051720232749,
+        "risk_mean": 3.9115022281101717
+      },
+      "2": {
+        "front_size": 21,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99875,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.085513056959165,
+        "energy_mean": 0.0033492629925989266,
+        "risk_mean": 2.4577835111522752
+      }
+    },
+    {
+      "0": {
+        "front_size": 11,
+        "feasible_count": 67,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.270353340844643,
+        "energy_mean": 0.0036014071753313758,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 12,
+        "feasible_count": 76,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 21.488811665579178,
+        "energy_mean": 0.001970252144908337,
+        "risk_mean": 3.9125644221115095
+      },
+      "2": {
+        "front_size": 17,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.017442502992118,
+        "energy_mean": 0.003429163908735351,
+        "risk_mean": 2.396956578370202
+      }
+    },
+    {
+      "0": {
+        "front_size": 6,
+        "feasible_count": 66,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.878192174573563,
+        "energy_mean": 0.003486421556649082,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 17,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 21.980107206529865,
+        "energy_mean": 0.0019954708922796565,
+        "risk_mean": 4.137334519329156
+      },
+      "2": {
+        "front_size": 17,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.998,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.34653595686432,
+        "energy_mean": 0.0034547788822890156,
+        "risk_mean": 2.38593950184029
+      }
+    },
+    {
+      "0": {
+        "front_size": 7,
+        "feasible_count": 69,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.563996110560865,
+        "energy_mean": 0.0036749071822035078,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 22,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 21.553642310167202,
+        "energy_mean": 0.001999624575578577,
+        "risk_mean": 3.43914457365565
+      },
+      "2": {
+        "front_size": 20,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.00452793126583,
+        "energy_mean": 0.0034982716849329145,
+        "risk_mean": 2.1707977652270016
+      }
+    },
+    {
+      "0": {
+        "front_size": 7,
+        "feasible_count": 67,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.910513260558954,
+        "energy_mean": 0.003549197370793664,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 18,
+        "feasible_count": 79,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 21.374493605615775,
+        "energy_mean": 0.001996477460590243,
+        "risk_mean": 3.59784770345287
+      },
+      "2": {
+        "front_size": 14,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 22.59851879105987,
+        "energy_mean": 0.0034898455153306016,
+        "risk_mean": 2.22351430557738
+      }
+    },
+    {
+      "0": {
+        "front_size": 6,
+        "feasible_count": 66,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.54613132769127,
+        "energy_mean": 0.0036343880962297335,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 15,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 22.584521534275545,
+        "energy_mean": 0.0018450228105856743,
+        "risk_mean": 4.427431581901433
+      },
+      "2": {
+        "front_size": 10,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99775,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.025858605607247,
+        "energy_mean": 0.0036341344753761445,
+        "risk_mean": 2.3466916363008847
+      }
+    },
+    {
+      "0": {
+        "front_size": 9,
+        "feasible_count": 67,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.57471921483487,
+        "energy_mean": 0.0036704359577835193,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 22,
+        "feasible_count": 78,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 21.426228996854384,
+        "energy_mean": 0.0019969519559703756,
+        "risk_mean": 3.4716008349579046
+      },
+      "2": {
+        "front_size": 17,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.74292750550145,
+        "energy_mean": 0.0034604868593042333,
+        "risk_mean": 2.1617079642437766
+      }
+    },
+    {
+      "0": {
+        "front_size": 7,
+        "feasible_count": 70,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.075089938657499,
+        "energy_mean": 0.003607963024753643,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 15,
+        "feasible_count": 78,
+        "pop_size": 80,
+        "hv": 0.9985,
+        "igd_proxy": Infinity,
+        "delay_mean": 21.626757892155627,
+        "energy_mean": 0.001926159352111157,
+        "risk_mean": 3.2998059464954306
+      },
+      "2": {
+        "front_size": 16,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.910489036698003,
+        "energy_mean": 0.0034691723506442597,
+        "risk_mean": 2.519420001334673
+      }
+    }
+  ],
+  "IMTCMO-BS": [
+    {
+      "0": {
+        "front_size": 22,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.826675964515188,
+        "energy_mean": 0.0026737757828676017,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 10,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99775,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.173947345913415,
+        "energy_mean": 0.0016006617111882428,
+        "risk_mean": 5.72970664150138
+      },
+      "2": {
+        "front_size": 12,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.998,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.154337607931808,
+        "energy_mean": 0.0028108260282071976,
+        "risk_mean": 2.48424021094334
+      }
+    },
+    {
+      "0": {
+        "front_size": 13,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.065751467314607,
+        "energy_mean": 0.002549838006904043,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 22,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99775,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.910340101210828,
+        "energy_mean": 0.0016775708567629821,
+        "risk_mean": 5.6697918172479
+      },
+      "2": {
+        "front_size": 24,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9985,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.500175995828823,
+        "energy_mean": 0.0027030177278677034,
+        "risk_mean": 2.0603501981560344
+      }
+    },
+    {
+      "0": {
+        "front_size": 7,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.467879020264974,
+        "energy_mean": 0.0026312746118004266,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 23,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99625,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.44696510160644,
+        "energy_mean": 0.001656762463123463,
+        "risk_mean": 7.221954257207895
+      },
+      "2": {
+        "front_size": 22,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.999,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.89659575587035,
+        "energy_mean": 0.002733371148823242,
+        "risk_mean": 3.0995936827341155
+      }
+    },
+    {
+      "0": {
+        "front_size": 11,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.499018220573609,
+        "energy_mean": 0.0027337799804017975,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 11,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99825,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.580682902038696,
+        "energy_mean": 0.0015796777673380581,
+        "risk_mean": 5.189948639805874
+      },
+      "2": {
+        "front_size": 21,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99825,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.84096055446944,
+        "energy_mean": 0.0027302905141182296,
+        "risk_mean": 3.8019363449519474
+      }
+    },
+    {
+      "0": {
+        "front_size": 6,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.549258968632394,
+        "energy_mean": 0.0027633104488337225,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 15,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99775,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.74284939700642,
+        "energy_mean": 0.0016037746733492439,
+        "risk_mean": 4.79150840487068
+      },
+      "2": {
+        "front_size": 17,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.998,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.24665183786293,
+        "energy_mean": 0.002906919579252728,
+        "risk_mean": 2.668428399960178
+      }
+    },
+    {
+      "0": {
+        "front_size": 7,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.327104251966603,
+        "energy_mean": 0.002486074384774178,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 17,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.996,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.668902455024046,
+        "energy_mean": 0.0016506945979651224,
+        "risk_mean": 4.825416648430273
+      },
+      "2": {
+        "front_size": 30,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 26.935626294223947,
+        "energy_mean": 0.0027022618735090516,
+        "risk_mean": 3.3304223427767496
+      }
+    },
+    {
+      "0": {
+        "front_size": 6,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.528412583365249,
+        "energy_mean": 0.0023822954541693306,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 24,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99875,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.504346468751503,
+        "energy_mean": 0.0015996145642220578,
+        "risk_mean": 6.065847374681546
+      },
+      "2": {
+        "front_size": 11,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99825,
+        "igd_proxy": Infinity,
+        "delay_mean": 27.095032108760602,
+        "energy_mean": 0.0025432528908706288,
+        "risk_mean": 1.9525414149356206
+      }
+    },
+    {
+      "0": {
+        "front_size": 9,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 12.695051786305697,
+        "energy_mean": 0.002279506163355025,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 18,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9985,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.546574682441594,
+        "energy_mean": 0.0016122944491272634,
+        "risk_mean": 4.84922634528115
+      },
+      "2": {
+        "front_size": 15,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99825,
+        "igd_proxy": Infinity,
+        "delay_mean": 27.817437372499718,
+        "energy_mean": 0.0027592378998224166,
+        "risk_mean": 2.0507752307387497
+      }
+    },
+    {
+      "0": {
+        "front_size": 39,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.451321589953363,
+        "energy_mean": 0.0022541965029827444,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 14,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99625,
+        "igd_proxy": Infinity,
+        "delay_mean": 24.398679738686084,
+        "energy_mean": 0.0015853170094828582,
+        "risk_mean": 4.792924624897703
+      },
+      "2": {
+        "front_size": 16,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.998,
+        "igd_proxy": Infinity,
+        "delay_mean": 25.828842376478008,
+        "energy_mean": 0.0029233244207093633,
+        "risk_mean": 3.303014838922247
+      }
+    },
+    {
+      "0": {
+        "front_size": 7,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99975,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.801005062865368,
+        "energy_mean": 0.002489695489585671,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 28,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99575,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.99517837046014,
+        "energy_mean": 0.0015976789008056997,
+        "risk_mean": 6.4312304661099144
+      },
+      "2": {
+        "front_size": 16,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99925,
+        "igd_proxy": Infinity,
+        "delay_mean": 27.23155670599288,
+        "energy_mean": 0.0027493374540214555,
+        "risk_mean": 3.173435269945722
+      }
+    }
+  ],
+  "MTDMS": [
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 8.670708790128995,
+        "energy_mean": 0.002474587811166214,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99325,
+        "igd_proxy": Infinity,
+        "delay_mean": 20.724127463462523,
+        "energy_mean": 0.0019410743351702877,
+        "risk_mean": 4.479569090853983
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99675,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.710477961736117,
+        "energy_mean": 0.006763978843331459,
+        "risk_mean": 2.4622059423294695
+      }
+    },
+    {
+      "0": {
+        "front_size": 10,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 7.525932206702494,
+        "energy_mean": 0.0023861389653633425,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9775,
+        "igd_proxy": Infinity,
+        "delay_mean": 14.888466375764569,
+        "energy_mean": 0.0038638335123974523,
+        "risk_mean": 2.1318187069588412
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 9.419025581063064,
+        "energy_mean": 0.006923604393558934,
+        "risk_mean": 1.679624678346809
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 6.717012656606608,
+        "energy_mean": 0.0031867327141666202,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99325,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.23011914636857,
+        "energy_mean": 0.003932352994382627,
+        "risk_mean": 6.931081325028552
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 9.571052186924561,
+        "energy_mean": 0.0061507339283486525,
+        "risk_mean": 0.0
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9995,
+        "igd_proxy": Infinity,
+        "delay_mean": 7.1784476279073814,
+        "energy_mean": 0.0030509220292715368,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.991,
+        "igd_proxy": Infinity,
+        "delay_mean": 18.004715930124874,
+        "energy_mean": 0.0027496856077250235,
+        "risk_mean": 4.2008236857244174
+      },
+      "2": {
+        "front_size": 4,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 9.355441964761713,
+        "energy_mean": 0.007330157506010354,
+        "risk_mean": 3.1311788616967524
+      }
+    },
+    {
+      "0": {
+        "front_size": 9,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 8.528742640459285,
+        "energy_mean": 0.0022366503210346765,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9965,
+        "igd_proxy": Infinity,
+        "delay_mean": 30.05146720248242,
+        "energy_mean": 0.0010093853915255288,
+        "risk_mean": 1.6333339806052607
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 9.385147902625373,
+        "energy_mean": 0.006875217482939089,
+        "risk_mean": 1.2682384026721987
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 7.588038030393084,
+        "energy_mean": 0.0023945237114646203,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99175,
+        "igd_proxy": Infinity,
+        "delay_mean": 23.068259991347993,
+        "energy_mean": 0.0018992065550798916,
+        "risk_mean": 4.491770862711646
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99725,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.081050881483415,
+        "energy_mean": 0.007449942264902605,
+        "risk_mean": 2.250339308433296
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.849749583407162,
+        "energy_mean": 0.0014275169767365443,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99375,
+        "igd_proxy": Infinity,
+        "delay_mean": 21.063339049795292,
+        "energy_mean": 0.00177569354206778,
+        "risk_mean": 4.75588387549814
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 9.340704991327808,
+        "energy_mean": 0.0070419945545007415,
+        "risk_mean": 3.3432026939230903
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 7.555852548225197,
+        "energy_mean": 0.002690725741123224,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99875,
+        "igd_proxy": Infinity,
+        "delay_mean": 11.458832105035452,
+        "energy_mean": 0.0031523499854281553,
+        "risk_mean": 2.8148486205516443
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9965,
+        "igd_proxy": Infinity,
+        "delay_mean": 10.7536624763811,
+        "energy_mean": 0.005938792596665727,
+        "risk_mean": 3.0518403675609584
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 7.191717716392729,
+        "energy_mean": 0.0029850622640762475,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.9855,
+        "igd_proxy": Infinity,
+        "delay_mean": 31.014236343569497,
+        "energy_mean": 0.0012236304062348963,
+        "risk_mean": 0.7410037632041379
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 9.520744514140143,
+        "energy_mean": 0.006503288117174296,
+        "risk_mean": 0.0
+      }
+    },
+    {
+      "0": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 6.9803664680083255,
+        "energy_mean": 0.0027864842940063554,
+        "risk_mean": 0.0
+      },
+      "1": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 0.99625,
+        "igd_proxy": Infinity,
+        "delay_mean": 15.488636671890884,
+        "energy_mean": 0.0024597122051806396,
+        "risk_mean": 4.996889740462217
+      },
+      "2": {
+        "front_size": 80,
+        "feasible_count": 80,
+        "pop_size": 80,
+        "hv": 1.0,
+        "igd_proxy": Infinity,
+        "delay_mean": 9.02343898413809,
+        "energy_mean": 0.006780336802682812,
+        "risk_mean": 0.547940265741067
+      }
+    }
+  ]
+}

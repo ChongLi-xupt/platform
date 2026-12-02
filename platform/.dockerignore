@@ -1,0 +1,14 @@
+**/.git
+**/__pycache__
+**/*.pyc
+runs
+docker-data
+整合成果
+*.tar
+*.tar.gz
+*.zip
+verification_report.json
+vendor/Edge-FML/**
+!vendor/Edge-FML/LICENSE
+vendor/PFDM-CMOEA/experiments
+vendor/PFDM-CMOEA/.git

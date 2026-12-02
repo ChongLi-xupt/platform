@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>运行原配置对比实验</title>
+<link rel="stylesheet" href="/style.css">
+<article style="max-width:1050px;margin:2rem auto;padding:1rem">
+  <a href="/original/comparison.html">查看原始结果表</a>
+  <h1>PFDM-CMOEA 原配置对比实验</h1>
+  <p>四个场景、六种算法、种群 80、200 代、种子 42–51。每个场景输出后，与归档逐项核对。</p>
+  <button type="button" id="start" disabled>启动完整对比</button>
+  <p id="state" role="status">正在读取批次</p>
+  <div id="results"></div>
+  <details><summary>运行日志</summary><pre id="log"></pre></details>
+</article>
+<script>
+const endpoint = '/api/research/comparison';
+const button = document.querySelector('#start');
+const state = document.querySelector('#state');
+const results = document.querySelector('#results');
+const labels = {running:'运行中', succeeded:'已完成', failed:'失败', interrupted:'已中断'};
+let starting = false;
+
+async function refresh() {
+  try {
+    const response = await fetch(endpoint);
+    if (!response.ok) throw new Error('对比服务暂不可用');
+    const batches = await response.json();
+    const batch = batches.find(item => item.status === 'running') || batches[0];
+    button.disabled = starting || batch?.status === 'running';
+    state.textContent = batch
+      ? batch.id + ' · ' + labels[batch.status] + ' · 已输出 ' + batch.scenarios.length + '/4 个场景'
+      : '尚无对比批次';
+    document.querySelector('#log').textContent = batch?.log || '';
+    results.replaceChildren();
+    for (const item of batch?.scenarios || []) {
+      const section = document.createElement('section');
+      const title = document.createElement('h2');
+      title.textContent = item.scenario;
+      const link = document.createElement('a');
+      link.href = endpoint + '/' + batch.id + '/' + item.scenario;
+      link.textContent = '下载本次逐次运行结果';
+      const list = document.createElement('ul');
+      for (const row of item.algorithms) {
+        const line = document.createElement('li');
+        line.textContent = row.algorithm + ' · 与归档指标完全一致 ' + row.matching_runs +
+          '/' + row.expected_runs + ' 次 · 本次输出 ' + row.actual_runs + ' 次';
+        list.append(line);
+      }
+      section.append(title, link, list);
+      results.append(section);
+    }
+  } catch (error) {
+    button.disabled = true;
+    state.textContent = error.message;
+  }
+}
+
+button.addEventListener('click', async () => {
+  starting = true;
+  button.disabled = true;
+  try {
+    const response = await fetch(endpoint, {method:'POST', headers:{'Content-Type':'application/json'}, body:'{}'});
+    if (!response.ok) throw new Error((await response.json()).error || '启动失败');
+    await refresh();
+  } catch (error) {
+    state.textContent = error.message;
+  } finally {
+    starting = false;
+  }
+});
+refresh();
+setInterval(refresh, 5000);
+</script>
+</html>

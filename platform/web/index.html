@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>异构边缘协同优化实验平台</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="workspace">
+<a class="skip-link" href="#results">跳到运行结果</a>
+<header class="workspace-header">
+  <div class="topbar">
+    <a class="product" href="/">边缘优化实验平台</a>
+    <nav class="workspace-nav" aria-label="主导航">
+      <a href="/" aria-current="page">单次实验</a>
+      <a href="/comparison.html">算法对比</a>
+      <a href="/original">论文归档</a>
+    </nav>
+    <span id="environment" class="environment">正在连接本机服务</span>
+  </div>
+</header>
+<main>
+  <aside>
+    <section aria-labelledby="config-title">
+      <h2 id="config-title">新建实验</h2>
+      <form id="config">
+        <label>优化方法<select name="algorithm"><option>PFDM-CMOEA</option><option>Edge-FML</option></select></label>
+        <label>实验场景<select name="scenario" required></select></label>
+        <details class="parameter-panel">
+          <summary>种子与运行预算</summary>
+          <div class="grid">
+            <label>搜索种子<input name="seed" type="number" value="42" min="0" max="2147483647" required></label>
+            <label>场景种子<input name="scenario_seed" type="number" value="123" min="0" max="2147483647" required></label>
+            <label id="generation-label"><span>迭代代数</span><input name="generations" type="number" min="1" max="500" value="5" required></label>
+            <label>种群规模<input name="population" type="number" min="10" max="200" value="20" required></label>
+            <label class="edge-only" hidden>协同轮数<input name="rounds" type="number" min="1" max="100" value="2" required></label>
+            <label class="edge-only" hidden>区域数量<input name="regions" type="number" min="2" max="30" value="6" required></label>
+          </div>
+        </details>
+        <p id="method-note" class="muted"></p>
+        <button type="submit" class="primary-wide" disabled>运行实验</button>
+      </form>
+    </section>
+    <section aria-labelledby="history-title">
+      <div class="heading">
+        <h2 id="history-title">实验记录</h2>
+        <button type="button" class="quiet" id="refresh">刷新</button>
+      </div>
+      <label class="sr-only" for="job-filter">按算法、场景或状态筛选实验</label>
+      <input id="job-filter" type="search" placeholder="搜索算法、场景或状态">
+      <div id="jobs"></div>
+      <div class="selection-bar" id="selection-bar" hidden>
+        <span id="selection-count" class="muted" aria-live="polite"></span>
+        <button type="button" class="quiet" id="clear-selection">清空</button>
+        <button type="button" id="compare" class="secondary" disabled>比较记录</button>
+      </div>
+      <details>
+        <summary>导入历史结果</summary>
+        <p class="muted">支持平台 v1 JSON，并保留历史来源。</p>
+        <label>结果来源<input id="source" placeholder="填写来源"></label>
+        <label>结果文件<input id="file" type="file" accept=".json"></label>
+        <button type="button" class="secondary" id="import">导入</button>
+      </details>
+    </section>
+  </aside>
+  <article id="results" tabindex="-1">
+    <div id="message" role="status" class="notice" hidden></div>
+    <section>
+      <div class="heading result-heading">
+        <div>
+          <h1>运行结果</h1>
+          <p id="run-context" class="muted" hidden></p>
+        </div>
+        <div class="result-tools">
+          <span id="run-status" hidden></span>
+          <label id="region-label" hidden>区域<select id="region"></select></label>
+        </div>
+      </div>
+      <div id="empty" class="empty-state">从实验记录中选择一个任务，或运行新实验。</div>
+      <div id="result" hidden>
+        <div id="stats" class="stats"></div>
+        <div class="heading plot-heading">
+          <h2>可行 Pareto 解集</h2>
+          <button type="button" id="reset-view" class="secondary">重置视角</button>
+        </div>
+        <p class="muted" id="plot-help">拖动旋转 · 滚轮缩放 · 方向键调节 · 点选方案</p>
+        <svg id="plot" tabindex="0" role="group" aria-label="可行 Pareto 解集三维散点图" aria-describedby="plot-help"></svg>
+        <p id="metric-labels" class="muted"></p>
+        <section class="decision-panel" aria-labelledby="decision-title">
+          <h2 id="decision-title">方案选择</h2>
+          <div class="grid preference-grid">
+            <label>时延偏好<input class="weight" type="number" min="0" step="0.1" value="1"></label>
+            <label><span id="energy-weight">能耗偏好</span><input class="weight" type="number" min="0" step="0.1" value="1"></label>
+            <label>安全风险偏好<input class="weight" type="number" min="0" step="0.1" value="1"></label>
+          </div>
+          <button type="button" id="recommend" class="secondary">选择偏好方案</button>
+          <pre id="decision" aria-live="polite">尚未选择方案</pre>
+        </section>
+        <div class="actions"><a id="json">导出 JSON</a><a id="csv">导出解集 CSV</a></div>
+        <details><summary>模型与实验追溯信息</summary><pre id="metadata"></pre></details>
+      </div>
+    </section>
+    <section class="log-panel">
+      <div class="heading"><h2>运行日志</h2><button type="button" id="cancel" class="secondary danger" hidden>取消当前实验</button></div>
+      <details id="log-panel"><summary>查看日志文本</summary><pre id="log">暂无日志</pre></details>
+    </section>
+    <section id="saved-comparison" hidden tabindex="-1">
+      <h2>已保存实验比较</h2>
+      <div id="comparison"></div>
+    </section>
+  </article>
+</main>
+<script src="/pareto-plot.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

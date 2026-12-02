@@ -1,5 +1,7 @@
 # PFDM-CMOEA
 
+本地集成版包含 PFDM-CMOEA 原仓库的 `core/` 和 `experiments/`。Web 平台从仓库根目录加载 PFDM-CMOEA，Edge-FML 通过 `platform/edge_fml/` 中的 Python 移植运行。原 MATLAB 实现位于 `extensions/Edge-FML/`，用于核对算法、基准和实验配置。部署和评价方法见 [平台说明](platform/INTEGRATION.md)。
+
 **Personalized Federated Dual-Membrane Constrained Multi-Objective Evolutionary Algorithm** for joint task offloading and resource allocation in heterogeneous edge computing environments.
 
 This repository contains the complete, runnable source code of PFDM-CMOEA, five baseline algorithms, the ablation-study framework, and the statistical analysis pipeline used in the paper.

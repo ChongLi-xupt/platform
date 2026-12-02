@@ -1,0 +1,2 @@
+# Preserve source hashes and the exact bytes of archived experiment assets.
+platform/web/original/** -text

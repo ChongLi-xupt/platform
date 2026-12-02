@@ -1,0 +1,21 @@
+name: pfdm-integrated
+services:
+  platform:
+    image: pfdm-integrated:1.0.0
+    build:
+      context: ..
+      dockerfile: platform/Dockerfile
+      args:
+        BASE_IMAGE: ${EDGE_BASE_IMAGE:-python:3.12-slim}
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.org/simple}
+    init: true
+    ports:
+      - "127.0.0.1:8766:8765"
+    environment:
+      EDGE_ALLOWED_HOSTS: "127.0.0.1:8766,localhost:8766"
+    volumes:
+      - edge-results:/data
+    restart: unless-stopped
+    stop_grace_period: 20s
+volumes:
+  edge-results:

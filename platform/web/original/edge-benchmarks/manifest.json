@@ -1,0 +1,26 @@
+{
+  "benchmark_small": {
+    "regions": 5,
+    "sha256": "f4fb08c25720ce520fccddfe1a3b8a5ce0865b87026ac0d0bc71b71013e3db56",
+    "json_sha256": "2be650ca5059adc73c1d557618d1de7d6c10032a8bd521424e14dde34368f60f",
+    "source": "https://github.com/ChongLi-xupt/Edge-FML/blob/764f47aa9b7d7b1dad07a2976a2789487e1361f0/benchmarks/benchmark_small.mat"
+  },
+  "benchmark_medium": {
+    "regions": 10,
+    "sha256": "481d0c969ed90154f512b4d2785aa4674eb56c6e3fb205b770be8cd79be2aa46",
+    "json_sha256": "c3b0757db13cfaf35d923465c14306eabafd0d150a704ef7c7e097fb7fecd364",
+    "source": "https://github.com/ChongLi-xupt/Edge-FML/blob/764f47aa9b7d7b1dad07a2976a2789487e1361f0/benchmarks/benchmark_medium.mat"
+  },
+  "benchmark_large": {
+    "regions": 20,
+    "sha256": "5f8fee2e4a88fee5ca2a9276488d0c53995d861f96e14caa2a4b8f00beede39b",
+    "json_sha256": "7614590eb74d9d0be878c4c8ea897991f6ad92044d9562d061c2e363d1a536a0",
+    "source": "https://github.com/ChongLi-xupt/Edge-FML/blob/764f47aa9b7d7b1dad07a2976a2789487e1361f0/benchmarks/benchmark_large.mat"
+  },
+  "benchmark_heterogeneous": {
+    "regions": 10,
+    "sha256": "ee32d4e7527804bcf87345f4dd67cebaaacaf64639e76497899f3a89de0c7846",
+    "json_sha256": "204ad68acd3c74e0f786df9c5248aeec39c9178d902fc1c8d53d99e97b232a08",
+    "source": "https://github.com/ChongLi-xupt/Edge-FML/blob/764f47aa9b7d7b1dad07a2976a2789487e1361f0/benchmarks/benchmark_heterogeneous.mat"
+  }
+}

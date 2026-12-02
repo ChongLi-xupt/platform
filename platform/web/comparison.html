@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>算法对比实验</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="workspace">
+<a class="skip-link" href="#batch-results">跳到批次结果</a>
+<header class="workspace-header">
+  <div class="topbar">
+    <a class="product" href="/">边缘优化实验平台</a>
+    <nav class="workspace-nav" aria-label="主导航">
+      <a href="/">单次实验</a>
+      <a href="/comparison.html" aria-current="page">算法对比</a>
+      <a href="/original">论文归档</a>
+    </nav>
+  </div>
+</header>
+<main>
+<aside>
+<section>
+<h2>新建对比</h2>
+<form id="compare-config">
+<label>问题模型<select name="algorithm"><option>PFDM-CMOEA</option><option>Edge-FML</option></select></label>
+<label>场景<select name="scenario"></select></label>
+<fieldset class="baseline-fieldset"><legend>对比基线</legend><div id="baselines"></div></fieldset>
+<details class="parameter-panel"><summary>种子与运行预算</summary><div class="grid">
+<label>搜索种子<input name="seed" type="number" min="0" max="2147483647" value="42" required></label>
+<label>场景种子<input name="scenario_seed" type="number" min="0" max="2147483647" value="123" required></label>
+<label>种群规模<input name="population" type="number" min="10" max="200" value="50" required></label>
+<label>每轮代数 / 总代数<input name="generations" type="number" min="1" max="500" value="200" required></label>
+<label class="edge-only">轮数<input name="rounds" type="number" min="1" max="100" value="5" required></label>
+<label class="edge-only">区域数<input name="regions" type="number" min="2" max="30" value="6" required></label>
+</div></details>
+<p id="protocol" class="muted"></p>
+<button type="submit" class="primary-wide" disabled>运行对比</button>
+</form>
+</section>
+</aside>
+<article id="batch-results" tabindex="-1">
+<div id="batch-error" class="notice error" role="alert" hidden></div>
+<section>
+<div class="heading"><h1>算法对比</h1><button type="button" id="cancel-batch" class="secondary danger" hidden>取消此批次</button></div>
+<div class="batch-controls">
+  <label>对比记录<select id="batch"></select></label>
+  <label id="region-label" hidden>展示区域<select id="compare-region"></select></label>
+</div>
+<div id="batch-empty" class="empty-state">选择模型和基线后运行对比。</div>
+<div id="batch-progress" hidden>
+  <p id="batch-message" role="status" class="muted"></p>
+  <progress id="progress" aria-label="对比批次进度"></progress>
+</div>
+<div id="batch-table" class="table-scroll" hidden>
+<table class="compare-table"><caption class="sr-only">各算法对比指标</caption>
+<thead><tr><th scope="col">算法</th><th scope="col">状态</th><th scope="col">算法用时</th><th scope="col">HV</th><th scope="col">可行率</th><th scope="col">前沿点数</th><th scope="col">实验记录</th></tr></thead>
+<tbody id="compare-rows"></tbody>
+</table>
+</div>
+</section>
+<section id="compare-front" hidden>
+<div class="heading"><h2>可行 Pareto 前沿</h2><button type="button" id="reset-view" class="secondary">重置视角</button></div>
+<p id="compare-units" class="muted"></p>
+<p class="muted">拖动旋转，滚轮缩放，点击散点查看方案。</p>
+<fieldset class="plot-legend" id="series-legend"><legend>图中算法</legend></fieldset>
+<svg id="plot" tabindex="0" role="group" aria-label="多算法三维 Pareto 前沿"></svg>
+<details id="solution-panel"><summary>方案详情</summary><pre id="solution">尚未选择方案</pre></details>
+</section>
+</article>
+</main>
+<script src="/pareto-plot.js"></script>
+<script src="/comparison.js"></script>
+</body>
+</html>
